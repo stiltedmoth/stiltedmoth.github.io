@@ -26,6 +26,13 @@ h1, p
 .spanbox p, .spanbox h1, .spanbox h2
 {
     text-align: center;
+    margin-left: 12px;
+    margin-top: 12px;
+}
+
+.spanbox p
+{
+    margin-bottom: 12px;
 }
 
 /* NAV HEADER */
@@ -62,8 +69,7 @@ h1, p
 
 .profilespan .imgContainer
 {
-    width: 5%;
-    flex-grow: 1;
+    width: 15%;
     border-radius: 12px;
     margin: 12px;
     overflow: hidden;
@@ -74,6 +80,17 @@ h1, p
     width: 100%;
     margin: 0px;
     padding: 0px;
+}
+
+.profilespan .textContainer
+{
+    flex-grow: 10;
+}
+
+.profilespan .textContainer p, .profilespan .textContainer h1, .profilespan .textContainer h2
+{
+    margin-left: 12px;
+    margin-top: 12px;
 }
 
 /* Project List */
@@ -121,6 +138,25 @@ h1, p
 .projectspan .textContainer a
 {
     color: #aa2244;
+}
+
+.tagGroup
+{
+    display: flex;
+}
+
+.projectTag
+{
+    background-color: #aa2244;
+    border-radius: 16px;
+    margin-right: 8px;
+}
+
+.projectTag p
+{
+    padding-right: 6px;
+    padding-left: 6px;
+    padding-bottom: 4px;
 }
 
 /* CAROUSEL */
