@@ -14,20 +14,6 @@ h1, p
     margin-bottom: 0px;
 }
 
-.spanbox 
-{
-    margin: 12px;
-    padding: 1px;
-    background-color: #111111;
-    border-radius: 12px;
-    overflow: hidden;
-}
-
-.spanbox p, .spanbox h1, .spanbox h2
-{
-    text-align: center;
-}
-
 /* NAV HEADER */
 
 .nav-header
